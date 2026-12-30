@@ -6,12 +6,18 @@ The world runs fully offline. An optional **AI Chronicler** chat can steer histo
 
 ## Download
 
-Both files are in this folder: **https://gofile.io/d/HzZTu9g0**
+Both files are in this folder: **https://gofile.io/d/2VSTOQfi**
 
-- **Windows (64-bit, portable zip):** download `YearZero-1.0.0-win-x64-portable.zip`, unzip it, then open `Year Zero.exe`. No installer or admin rights are needed. Settings are saved in `%APPDATA%\Year Zero`.
-- **Linux (64-bit AppImage):** download `Year Zero-1.0.0.AppImage`, make it executable with `chmod +x "Year Zero-1.0.0.AppImage"`, then double-click it.
+- **Windows (64-bit, portable zip):** download `YearZero-1.1.0-win-x64-portable.zip`, unzip it, then open `Year Zero.exe`. No installer or admin rights are needed. Settings are saved in `%APPDATA%\Year Zero`.
+- **Linux (64-bit AppImage):** download `Year Zero-1.1.0.AppImage`, make it executable with `chmod +x "Year Zero-1.1.0.AppImage"`, then double-click it.
 
 The builds are not code-signed, so Windows SmartScreen or Linux may show a first-run warning. The Windows zip was packaged on Linux and has not been run on Windows; the Linux AppImage was run and tested.
+
+## What is new in 1.1.0
+
+- **Choose 8, 12, 16, 20 or 24 nations** on the start screen. Every living nation appears in the Great powers list and can be pinned.
+- **World powers:** five offline buttons on the selected nation card. **Inspire** boosts research, **Bounty** adds 12% population, **Plague** starts an outbreak, **Volcano** wakes a mountain, and **Peace** ends a war for that nation.
+- **More Chronicler shortcuts:** Make peace, Send a plague and New world of 20 nations. The AI can also set `nationCount` when it makes a new world.
 
 ## The AI Chronicler
 
@@ -38,7 +44,7 @@ The Chronicler reads a compact summary of the world every turn (year, nations, c
 | `incite_war`, `make_peace` | Start a war between neighbours, or end one |
 | `plague`, `volcano` | Seed an outbreak or wake a volcano |
 | `change_population` | Nudge a nation's population up or down |
-| `new_world` | Start a fresh world with a new seed and conditions |
+| `new_world` | Start a fresh world with a new seed, conditions and nation count (8 to 24) |
 
 Turn on **Auto-run** to let the Chronicler act as game master every few seconds. It switches itself off if a request fails.
 
@@ -46,14 +52,27 @@ Any sentence in **Add your own condition** is passed to the AI every turn as a r
 
 ## Make worlds different
 
-On the start screen you can set the seed, rules and world elements:
+On the start screen you can set the seed, rules, world elements, nation count and sea level:
 
 - **Rules:** Everyone is a genius (IQ 200), Mild plagues, Restless world.
 - **World elements:** Fertile earth, Harsh world, Plague age, Restless earth, Golden age, Age of conquest.
+- **Nations:** 8, 12, 16, 20 or 24.
 - **Sea level:** low, balanced or high, which changes the shape of the land.
 - **Custom condition:** free text for the AI Chronicler.
 
-The same seed, rules and elements always produce the same history.
+The same seed, rules, elements and nation count always produce the same history.
+
+## World powers (no AI needed)
+
+Pin a nation on the map or in the Great powers list, then use a button on the nation card:
+
+- **Inspire:** boosts that nation's current research.
+- **Bounty:** adds 12% to its population.
+- **Plague:** starts an outbreak in its capital.
+- **Volcano:** wakes a mountain near its land.
+- **Peace:** ends a war that involves that nation.
+
+The result appears under the buttons and in the Chronicle.
 
 ## Run from the project folder
 
